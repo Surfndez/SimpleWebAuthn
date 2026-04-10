@@ -54,7 +54,7 @@
     "cbor": "^5.1.0",
     "debug": "^4.3.2",
     "elliptic": "^6.5.3",
-    "jsrsasign": "^10.4.0",
+    "jsrsasign": "^11.1.1",
     "jwk-to-pem": "^2.0.4",
     "node-fetch": "^2.6.0",
     "node-rsa": "^1.1.1"
